@@ -1,0 +1,119 @@
+.videoCard {
+  width: 100%;
+}
+
+.thumbnail {
+  aspect-ratio: 16/9;
+  border-radius: var(--radius-md);
+  margin-bottom: 12px;
+}
+
+.info {
+  display: flex;
+  gap: 12px;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}
+
+.details {
+  flex: 1;
+}
+
+.title {
+  height: 16px;
+  width: 80%;
+  margin-bottom: 8px;
+}
+
+.meta {
+  height: 12px;
+  width: 50%;
+}
+
+.watchWrapper {
+  display: flex;
+  gap: 24px;
+}
+
+.main {
+  flex: 1;
+}
+
+.player {
+  aspect-ratio: 16/9;
+  border-radius: var(--radius-lg);
+  margin-bottom: 16px;
+}
+
+.watchTitle {
+  height: 24px;
+  width: 60%;
+  margin-bottom: 16px;
+}
+
+.watchInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.watchAvatar {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+}
+
+.watchBtn {
+  width: 120px;
+  height: 36px;
+  border-radius: var(--radius-full);
+}
+
+.sidebar {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sideCard {
+  display: flex;
+  gap: 12px;
+}
+
+.sideThumb {
+  width: 168px;
+  height: 94px;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.sideInfo {
+  flex: 1;
+  padding-top: 4px;
+}
+
+.sideTitle {
+  height: 12px;
+  width: 90%;
+  margin-bottom: 8px;
+}
+
+.sideMeta {
+  height: 10px;
+  width: 60%;
+}
+
+@media (max-width: 1024px) {
+  .watchWrapper {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+  }
+}
